@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Showroom Rack Display for WooCommerce - AfriNuad</title>
+<style>
+  body { margin: 0; background: #f5f4f0; color: #1c1c1a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.65; }
+  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 72px; background: #ffffff; }
+  h1 { margin: 0 0 12px; font-size: 2.2rem; line-height: 1.15; }
+  h2 { margin: 40px 0 12px; font-size: 1.55rem; line-height: 1.25; }
+  h3 { margin: 24px 0 8px; font-size: 1.15rem; }
+  p { margin: 0 0 16px; }
+  ul, ol { margin: 0 0 18px; padding-left: 24px; }
+  li { margin-bottom: 8px; }
+  img { display: block; max-width: 100%; height: auto; margin: 24px 0; border-radius: 8px; }
+  code { padding: 2px 6px; background: #f0efea; border-radius: 4px; font-size: 0.92em; }
+  .lead { font-size: 1.12rem; color: #44443f; }
+  .note { padding: 16px 18px; background: #faf6e9; border-left: 4px solid #d8a928; border-radius: 4px; }
+  hr { margin: 40px 0; border: 0; border-top: 1px solid #e2e0d9; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Showroom Rack Display for WooCommerce</h1>
+
+<p class="lead">Turn WooCommerce products into a physical retail rack. Showroom Rack Display hangs your products as garments on a showroom rail, lets shoppers turn them in 3D on hover or tap, and opens the product page when they click. Choose a straight wall rail, a rotating round rack, or a roller shutter rack that opens as visitors scroll.</p>
+
+<img src="https://raw.githubusercontent.com/fhrabbi555/Description_ShowRoomRackDisplay/main/images/showroom-rack-display-main.jpg" alt="Showroom Rack Display for WooCommerce showing products hanging on a rail with 3D hover turn, animated price tags, and Straight Rail, Round Rack, and Shutter Rack styles">
+
+<p>Showroom Rack Display is a WooCommerce product showcase plugin for clothing stores, fashion brands, streetwear drops, lookbooks, and online showrooms. Instead of a standard product grid, it places your products on a chrome rail with hanging price tags, gentle swaying motion, and a side-to-front 3D turn that makes browsing feel like shopping in a real store.</p>
+
+<hr>
+
+<h2>Three rack styles</h2>
+
+<h3>Straight rail</h3>
+<p>Garments hang along a wall-mounted chrome rail with brackets, soft shadows, and slightly randomized hanging angles. Hovering or tapping a garment turns it toward the shopper while its neighbours slide apart.</p>
+
+<h3>Round rack</h3>
+<p>Garments hang around a circular chrome ring. Visitors can rotate it with the mouse wheel, trackpad, horizontal drag, touch swipe, scrollbar, or arrow keys. Garments at the back appear smaller, dimmer, and layered behind the front arc of the ring for a realistic depth effect.</p>
+
+<h3>Shutter rack</h3>
+<p>A corrugated roller shutter with brush-painted text covers the rail like a closed shopfront. It rolls open when the rack scrolls into view or the pointer hovers over it, stays open while the rack is visible, closes again when scrolled out of view, and reopens the next time it appears.</p>
+
+<img src="https://raw.githubusercontent.com/fhrabbi555/Description_ShowRoomRackDisplay/main/images/straight-rail-rack.jpg" alt="Straight rail rack in Showroom Rack Display with garments hanging from a chrome rail and animated price tags">
+
+<img src="https://raw.githubusercontent.com/fhrabbi555/Description_ShowRoomRackDisplay/main/images/shutter-rack.jpg" alt="Shutter rack in Showroom Rack Display with a roller shutter rolling open to reveal hanging garments">
+
+<hr>
+
+<h2>Interactive shopping experience</h2>
+
+<ul>
+  <li><strong>3D hover and tap turn:</strong> garments start side-on and turn to their full front view when hovered on desktop or tapped on touch devices.</li>
+  <li><strong>Parting neighbours:</strong> nearby garments slide apart to make room for the turned product.</li>
+  <li><strong>Animated price tags:</strong> a paper price tag hangs above each garment, scales in after the turn, and pulses with a gold glow.</li>
+  <li><strong>Click to open product:</strong> clicking a turned garment opens its WooCommerce product page. The price tag and product caption are links too.</li>
+  <li><strong>Natural motion:</strong> garments hang at slightly random angles and sway gently like real clothes on hangers.</li>
+  <li><strong>Touch friendly:</strong> tap once to turn a garment and tap again to open the product page.</li>
+  <li><strong>Responsive layout:</strong> the rack adapts to desktop, tablet, and phone screens, with configurable columns to control garment size.</li>
+</ul>
+
+<hr>
+
+<h2>Per-product rack images</h2>
+
+<p>Add a dedicated <strong>Rack Display Images</strong> tab to every WooCommerce product and choose exactly how each item looks on the rail.</p>
+
+<ul>
+  <li><strong>Front Image:</strong> full front view of the garment, revealed when it turns. Falls back to the WooCommerce product image.</li>
+  <li><strong>Right Side Image:</strong> side-on view shown hanging on the rail. If left empty, the Front Image is turned side-on automatically so the interaction still works with one image.</li>
+  <li><strong>Back / Detail Image:</strong> stored with the product and reserved for a future update.</li>
+</ul>
+
+<p>Transparent PNG or WebP cutouts of garments with their hangers look best. Standard product photos also work and appear as framed cutouts.</p>
+
+<hr>
+
+<h2>Place a rack anywhere</h2>
+
+<h3>Shortcode</h3>
+<p>Add a rack to any page, post, or page-builder shortcode element:</p>
+<p><code>[showroom_rack]</code></p>
+<p>Every attribute is optional. Omitted attributes inherit your saved settings. Example:</p>
+<p><code>[showroom_rack rack_style="round" limit="5" columns="5" wall_color="#e7edf3" rail_color="#c9a24b" rail_style="gloss"]</code></p>
+
+<h3>Gutenberg block</h3>
+<p>Search for <strong>Showroom Rack</strong> in the block editor. The block shows a live server-side preview in the editor and renders on the front end through the same renderer as the shortcode.</p>
+
+<h3>Elementor widget</h3>
+<p>Search for <strong>Showroom Rack</strong> in the Elementor widget panel under the Showroom Rack category. Native Elementor controls cover products, rack type, columns, spacing, colors, and animation, with changes updating live in the editor preview.</p>
+
+<hr>
+
+<h2>Easy customization</h2>
+
+<p>Set site-wide defaults under <strong>Settings &gt; Rack Display</strong>, then override them per rack with shortcode attributes, block controls, or Elementor controls.</p>
+
+<ul>
+  <li><strong>Products:</strong> show latest products, products from a category, or a manual selection of product IDs, with configurable product count.</li>
+  <li><strong>Layout:</strong> choose the rack type, edit the brush-painted shutter headline, and control visible columns from 1 to 8.</li>
+  <li><strong>Background:</strong> set any wall color for a bright studio or a dark moody showroom.</li>
+  <li><strong>Rail:</strong> tint the rail or ring and choose a metallic, gloss, or matte finish.</li>
+  <li><strong>Price tags:</strong> customize the tag paper color and price text color, and toggle the pulsing gold glow.</li>
+  <li><strong>Product captions:</strong> choose the caption color shown under a turned garment.</li>
+  <li><strong>Motion:</strong> adjust the turn speed, hanging rotation range, and spacing between products.</li>
+</ul>
+
+<hr>
+
+<h2>What is included</h2>
+
+<ul>
+  <li><strong><code>showroom-rack-display.zip</code></strong> - the main plugin ZIP file to upload to WordPress.</li>
+  <li><strong><code>documentation/index.html</code></strong> - complete documentation. Open this file in any web browser to read installation steps, settings, rack styles, shortcode attributes, block and Elementor controls, interactions, developer hooks, FAQ, and troubleshooting.</li>
+</ul>
+
+<p>The same documentation is also available inside WordPress under <strong>Settings &gt; Rack Display &gt; Documentation</strong> after activation.</p>
+
+<hr>
+
+<h2>Installation</h2>
+
+<ol>
+  <li>Download the item ZIP file from CodeCanyon and extract it.</li>
+  <li>Inside the extracted folder you will find <code>showroom-rack-display.zip</code>. This is the main plugin ZIP file.</li>
+  <li>In your WordPress admin, go to <strong>Plugins &gt; Add New &gt; Upload Plugin</strong>.</li>
+  <li>Choose <code>showroom-rack-display.zip</code>, click <strong>Install Now</strong>, then click <strong>Activate Plugin</strong>.</li>
+  <li>Make sure WooCommerce is installed and active.</li>
+  <li>Go to <strong>Settings &gt; Rack Display</strong> to configure products, rack style, colors, and motion.</li>
+  <li>Add a rack with the <code>[showroom_rack]</code> shortcode, the Showroom Rack Gutenberg block, or the Showroom Rack Elementor widget.</li>
+  <li>To read the full guide, open <code>documentation/index.html</code> from the extracted package in any browser.</li>
+</ol>
+
+<div class="note">
+  <strong>Quick reminder:</strong> Do not upload the outer CodeCanyon package. Extract it first, then upload <code>showroom-rack-display.zip</code> from inside the folder.
+</div>
+
+<hr>
+
+<h2>Requirements</h2>
+
+<ul>
+  <li>WordPress 6.0 or later</li>
+  <li>WooCommerce 6.0 or later, installed and active</li>
+  <li>PHP 7.4 or later</li>
+  <li>Works with Gutenberg and Elementor</li>
+  <li>WooCommerce High-Performance Order Storage (HPOS) compatible</li>
+  <li>Translation ready with a bundled <code>.pot</code> file</li>
+</ul>
+
+<hr>
+
+<h2>Frequently asked questions</h2>
+
+<h3>How do shoppers open a product from the rack?</h3>
+<p>On desktop, hover a garment to turn it to the front, then click it to open the product page. On touch devices, tap the garment to turn it, then tap again to open it. The price tag and caption are also links.</p>
+
+<h3>How does the round rack rotate?</h3>
+<p>Use the mouse wheel or trackpad over the rack, drag horizontally, swipe on a touch screen, drag the scrollbar, or focus the rack and press the arrow keys.</p>
+
+<h3>When does the shutter open and close?</h3>
+<p>The shutter starts closed. It rolls open when the rack scrolls into view or the pointer hovers over it, stays open while the rack remains in view, closes when scrolled out of view, and reopens the next time it appears. Moving the cursor away does not close an already open shutter.</p>
+
+<h3>What happens if I only add one product image?</h3>
+<p>When the Right Side Image is empty, the Front Image is shown turned side-on on the rail and turns to the full front on hover or tap. The interaction still works with a single image.</p>
+
+<h3>Can I change the look for different pages?</h3>
+<p>Yes. Settings &gt; Rack Display holds the global defaults, and each shortcode, block, or Elementor widget can override rack type, colors, spacing, columns, product source, and animation.</p>
+
+<hr>
+
+<p><strong>Developed by AfriNuad.</strong> Showroom Rack Display for WooCommerce turns an ordinary product list into a retail-style rack that shoppers can turn, explore, and click.</p>
+
+</main>
+</body>
+</html>
